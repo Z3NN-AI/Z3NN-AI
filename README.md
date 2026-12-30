@@ -9,6 +9,7 @@ My work sits at the intersection of local AI, computer vision and finance:
   MLX, GGUF and Core ML, published on Hugging Face
 - **Computer vision** — object segmentation and tracking, video
   understanding, emotion and activity recognition, video to 3D
+- **Voice** — text-to-speech and voice cloning with a real accent from Spain
 - **Local RAG** — fully offline, multimodal search over your own documents
 - **Finance** — tools for value investing and stock analysis,
   including a SwiftUI app with Siri and App Intents
